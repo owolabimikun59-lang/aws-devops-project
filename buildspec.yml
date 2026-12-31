@@ -1,0 +1,16 @@
+version: 0.2
+phases:
+  install:
+    runtime-versions:
+      nodejs: 22
+  build:
+    commands:
+      - node --check app.js
+      - node test.js
+  post_build:
+    commands:
+      - echo Build finished
+artifacts:
+  files:
+    - index.html
+    - app.js
